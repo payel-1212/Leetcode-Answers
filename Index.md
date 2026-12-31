@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [Intersection of Two Arrays](./LeetCode/Easy/Intersection%20of%20Two%20Arrays) - *Easy*
+
+## Two Pointers
+- [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) - *Medium*
