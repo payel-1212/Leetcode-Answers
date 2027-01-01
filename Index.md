@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) - *Medium*
+
+## strings
+- [Longest Substring Without Repeating Characters](./LeetCode/Medium/Longest%20Substring%20Without%20Repeating%20Characters) - *Medium*
