@@ -12,3 +12,6 @@ All solved problems organized by pattern/category.
 ## strings
 - [Longest Palindromic Substring](./LeetCode/Medium/Longest%20Palindromic%20Substring) - *Medium*
 - [Longest Substring Without Repeating Characters](./LeetCode/Medium/Longest%20Substring%20Without%20Repeating%20Characters) - *Medium*
+
+## Sort and Two pointerrs
+- [3Sum Closest](./LeetCode/Medium/3Sum%20Closest) - *Medium*
